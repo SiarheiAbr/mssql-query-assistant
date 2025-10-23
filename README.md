@@ -2,8 +2,8 @@
 
 ## Overview
 
-**MSSQL Query Assistant is a Visual Studio Code extension that connects **GitHub Copilot** directly to a **Microsoft SQL Server** database.  
-It allows developers, data analysts, and engineers to **ask natural-language questions** about their data and receive **automatically generated SQL queries and results\*\* — all within VS Code.
+**MSSQL Query Assistant** is a Visual Studio Code extension that connects **GitHub Copilot** directly to a **Microsoft SQL Server** database.  
+It allows developers, data analysts, and engineers to **ask natural-language questions** about their data and receive automatically generated SQL queries and results — all within VS Code.
 
 Instead of switching between documentation and SQL editors, you can simply ask Copilot:
 
@@ -129,19 +129,6 @@ DB_NAME=SampleDB
 
 You can set these before starting VS Code, or modify the configuration directly in src/extension.ts for testing.
 
-## Folder Structure
-
-mssql-query-assistant/
-│
-├── src/
-│ └── extension.ts # main logic and Copilot tool registration
-│
-├── package.json # extension manifest and commands
-├── tsconfig.json # TypeScript config
-├── README.md # project documentation
-└── .vscode/
-└── launch.json # debug configuration
-
 ## Troubleshooting
 
 - “Cannot find module ‘mssql’” → run npm install mssql
@@ -153,3 +140,11 @@ mssql-query-assistant/
 ```bash
 npm install --save-dev mocha @types/mocha
 ```
+
+## Examples of running
+
+<img width="779" height="690" alt="image" src="https://github.com/user-attachments/assets/05187e84-8f62-422e-8cdb-63f02ac5e3a2" />
+
+<img width="775" height="756" alt="image" src="https://github.com/user-attachments/assets/7575af1e-66c5-427e-9a94-3f7dd0f3cc79" />
+
+
