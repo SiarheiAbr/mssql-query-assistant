@@ -1,0 +1,57 @@
+{
+  "name": "mssql-query-assistant",
+  "displayName": "MSSQL Query Assistant",
+  "description": "VS Code Copilot connector for SQL query generation and schema exploration.",
+  "version": "1.0.0",
+  "publisher": "your-name",
+  "engines": {
+    "vscode": "^1.84.0"
+  },
+  "main": "./out/extension.js",
+  "activationEvents": [
+    "onCommand:mssqlQueryAssistant.connect"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "mssqlQueryAssistant.connect",
+        "title": "Connect to MSSQL Database"
+      }
+    ],
+    "languageModelTools": [
+      {
+        "name": "mssqlQueryAssistant_queryTool",
+        "displayName": "MSSQL Query Tool",
+        "modelDescription": "Generates and executes SQL queries against an MSSQL database.",
+        "userDescription": "Ask natural language questions about your MSSQL data.",
+        "canBeReferencedInPrompt": true,
+        "toolReferenceName": "mssql",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "prompt": {
+              "type": "string",
+              "description": "Natural language query or SQL question"
+            }
+          },
+          "required": [
+            "prompt"
+          ]
+        }
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/mssql": "^9.1.8",
+    "@types/tedious": "^4.0.14",
+    "@types/vscode": "^1.84.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "mssql": "^10.0.0"
+  }
+}
